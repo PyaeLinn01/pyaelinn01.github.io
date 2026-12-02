@@ -18,7 +18,7 @@ title: "Work Experience"
 .xp-card:hover { transform: translateY(-4px); box-shadow: 0 20px 35px rgba(0,0,0,0.15); border-color: #6366f1; }
 .xp-role { font-size: 18px; font-weight: 600; margin: 0 0 4px; color: var(--global-text-color); }
 .xp-meta { color: var(--global-text-color-light); font-size: 14px; margin-bottom: 12px; display: flex; flex-wrap: wrap; gap: 12px; }
-.xp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.xp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
 .xp-tag { padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; background: rgba(99,102,241,0.15); color: #818cf8; }
 .xp-list { margin: 0; padding-left: 18px; color: var(--global-text-color); }
 .xp-list a { color: #818cf8; font-weight: 600; }
@@ -36,9 +36,29 @@ title: "Work Experience"
       <div class="xp-item">
         <span class="xp-dot"></span>
         <article class="xp-card">
+          <p class="xp-role">AI and System Engineer · Global Walkers</p>
+          <div class="xp-meta">
+            <span><i class="fas fa-calendar"></i> April 2026 – Present</span>
+            <span><i class="fas fa-location-dot"></i> Yangon, Myanmar</span>
+          </div>
+          <ul class="xp-list">
+            <li>Developing Spatial AI solutions of 2D and 3D computer vision pipelines for autonomous driving perception and environment understanding. </li>
+            <li>Integrating real-time perception models and multi-sensor data workflows using ROS / ROS 2.</li>
+          </ul>
+          <ul class="xp-tags">
+            <li class="xp-tag">Computer Vision</li>
+            <li class="xp-tag">2D/3D Processing</li>
+            <li class="xp-tag">Spatial AI</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="xp-item">
+        <span class="xp-dot"></span>
+        <article class="xp-card">
           <p class="xp-role">AI Engineer · Dinger</p>
           <div class="xp-meta">
-            <span><i class="fas fa-calendar"></i> 22 Jul 2025 – Present</span>
+            <span><i class="fas fa-calendar"></i> Jul 2025 – Mar 2026</span>
             <span><i class="fas fa-location-dot"></i> Yangon, Myanmar</span>
           </div>
           <ul class="xp-list">
