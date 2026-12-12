@@ -1,5 +1,5 @@
 repos:
-  - PyaeLinn01/BEV_3D_To_2D_Annotation_Generating
+  - PyaeLinn01/BEV_Label_Generating_Using_2D_Segmentation
   - PyaeLinn01/BEV_3D_To_2D_Annotation_Generating 
   - PyaeLinn01/Face-Care
   - PyaeLinn01/Text-to-Image-Generator
