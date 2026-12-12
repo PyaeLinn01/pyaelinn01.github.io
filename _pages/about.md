@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Pyae Linn"
+#title: "Pyae Linn"
 author_profile: true
 redirect_from: 
   - /about/
@@ -47,7 +47,7 @@ redirect_from:
 
 .hero-grid {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: 1fr; /* Changed from: auto 1fr */
   gap: 2rem;
   align-items: start;
 }
@@ -456,15 +456,8 @@ redirect_from:
 
 <div class="about-hero">
   <div class="hero-grid">
-    <!-- Avatar -->
-    <div class="avatar-wrapper">
-      <div class="avatar-glow"></div>
-      <img class="avatar-img" src="{{ avatar_url }}" alt="{{ site.author.name }}" />
-      <div class="status-badge" title="Available for opportunities"></div>
-    </div>
     <!-- Hero Content -->
     <div class="hero-content">
-      <h1 class="hero-name">{{ site.author.name }}</h1>
       <p class="hero-title">
         <span>AI & ML Engineer</span>
         <span class="title-divider"></span>
@@ -489,18 +482,19 @@ redirect_from:
   <!-- Bio Section -->
   <div class="bio-section">
     <p class="bio-text">
-      I am a <span class="highlight">Computer Science student</span> with a strong foundation in core CS principles and a deep passion for <span class="highlight">Artificial Intelligence</span>.
+      I graduated with a <span class="highlight">B.C.Sc. (Knowledge Engineering)</span> from the University of Information Technology (UIT) and am currently applying for a <span class="highlight">Master's degree in Computer Science</span> in Taiwan for the Fall 2027 intake.
     </p>
     <p class="bio-text">
-      I have hands-on experience in multiple AI projects, including a <span class="highlight">Fruit Freshness Detection</span> system, a <span class="highlight">Mental Support Chatbot</span>, a <span class="highlight">Skin Condition Detection</span> system with personalized skincare advice, and an <span class="highlight">AI-powered Warehouse Management</span> system for sales prediction and faulty product detection.
+      In industry, I have worked as an AI Engineer at <span class="highlight">Dinger</span> (production OCR) and <span class="highlight">Global Walkers</span>, focusing on <span class="highlight">autonomous vehicles' 2D/3D perception, ROS, and Computer Vision</span>. In academic research, I have authored two peer-reviewed IEEE papers: <span class="highlight">myFoodQA</span> (IEEE iSAI-NLP 2025) and <span class="highlight">myNRC-OCR</span> (IEEE JCSSE 2026).
     </p>
     <p class="bio-text">
-      Beyond AI, I work with Java, PHP, Python, C++, JavaScript, databases, and software engineering.
+      My core expertise lies in <span class="highlight">AI, Computer Vision, Spatial AI, Autonomous 2D/3D Perception, ROS,</span> and <span class="highlight">Computer Science Algorithms</span>. Beyond work and research, I have won multiple hackathons and enjoy supporting emerging builders as a <span class="highlight">hackathon mentor</span>.
     </p>
     <!-- Achievement Chips -->
     <div class="achievements">
+      <span class="achievement-chip"><i class="fas fa-file-alt"></i> 2x IEEE Published Researcher</span>
       <span class="achievement-chip"><i class="fas fa-trophy"></i> Samsung AI Hackathon 2024 Winner</span>
-      <span class="achievement-chip"><i class="fas fa-award"></i> Code2Career Hackathon 2024 Winner</span>
+      <span class="achievement-chip"><i class="fas fa-users"></i> Code2Career Hackathon 2024 Winner</span>
     </div>
   </div>
 </div>
@@ -548,7 +542,7 @@ redirect_from:
       <div class="contact-icon"><i class="fas fa-envelope"></i></div>
       <div class="contact-info">
         <span class="contact-label">Email</span>
-        <span class="contact-value">{{ site.author.email }}</span>
+        <span class="contact-value">pyaelinndev@gmail.com</span>
       </div>
     </a>
     <a class="contact-item" href="{{ site.author.uri }}" target="_blank" rel="noopener">

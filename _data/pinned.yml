@@ -1,9 +1,9 @@
 repos:
-  - PyaeLinn01/ReliefBuddy-AI_Mental_Support_Chatbot
-  - PyaeLinn01/fruit-freshness-detector
+  - PyaeLinn01/BEV_3D_To_2D_Annotation_Generating
+  - PyaeLinn01/BEV_3D_To_2D_Annotation_Generating 
   - PyaeLinn01/Face-Care
   - PyaeLinn01/Text-to-Image-Generator
   - PyaeLinn01/tesstrain
   - PyaeLinn01/Phishing-URL-Detector
-  - PyaeLinn01/Gestured_Cubic
-  - PyaeLinn01/face_recognition_cnn
+  - PyaeLinn01/fruit-freshness-detector
+  - PyaeLinn01/Gestured_Cubic 
